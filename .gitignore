@@ -1,0 +1,6 @@
+.env
+*.exe
+*.json
+*.json.corrupt*
+ajax.go
+dtek-bot-go
